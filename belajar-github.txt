@@ -6,3 +6,4 @@ kampus upi
 login
 -nama
 -password
+-email
